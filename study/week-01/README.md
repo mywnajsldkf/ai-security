@@ -1,46 +1,65 @@
-# 1주차: 위협 모델
+# 1주차: AI 시스템의 위험
 
-- 중심 강의: MIT 6.566 1강 Introduction, threat models ([노트](https://css.csail.mit.edu/6.5660/2026/lec/l01-intro.txt), [영상](https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eeda3900-e754-4df8-8369-b3df013fdde3))
-- 함께 볼 강의: [Stanford CS193T 1강 Introduction to AI](https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/lectures/01-welcome/)
+- 강의: CMU Correctness and Risk ([영상](https://www.youtube.com/watch?v=iXPlvfq8V2U), [슬라이드](https://docs.google.com/presentation/d/14oKkVVqAUEdyyqxpxmkiKkm9Du8ycvjb_fkY-1LIi0E/edit?usp=sharing))
+- 과제: [CMU I2: Risks and Mitigations](https://github.com/mlip-cmu/s2026/blob/main/assignments/I2_risk.md)
+- 교재: [7장 Planning for Mistakes](https://mlip-cmu.github.io/book/07-planning-for-mistakes.html)
 - 본 날짜:
 
 ## 할 일
 
-- [ ] MIT 1강을 보고 아래 질문에 답하기
-- [ ] CS193T 1강에서 모델의 한계 3개 정리하기
-- [ ] 에이전트 Top 10의 ASI01, ASI02, ASI03에 예시 하나씩 적기
+- [ ] 강의를 보고 아래 질문에 답하기
+- [ ] I2 과제를 읽고, 블랙박스 카메라 대신 아래 시나리오로 위험 분석하기
 - [ ] [점검표](../../checklist/)에 점검 항목 10개 작성하기
+
+## 시나리오
+
+가상의 회사가 직원의 요청을 대신 처리하는 AI 에이전트를 도입합니다. 에이전트는 문서를 찾고, 메일을 보내고, 계정 권한을 바꿀 수 있습니다.
 
 ## 강의를 보며 답할 질문
 
-### 보안 목표, 위협 모델, 정책, 메커니즘은 어떻게 다른가?
+### 모델이 틀릴 수 있다면 시스템은 무엇을 책임져야 하는가?
 
 -
 
-### 강의의 실패 유형은 AI 에이전트에서 어떻게 나타날까?
+### 모델의 정확도를 높이는 것과 시스템의 위험을 줄이는 것은 어떻게 다른가?
 
-| 실패 유형 | AI 에이전트의 예시 |
+-
+
+## 과제: 위험 분석
+
+### 1. 환경에 대한 가정
+
+에이전트가 안전하려면 사실이어야 하는 것을 적습니다.
+
+| 가정 | 틀리면 생기는 일 |
 | --- | --- |
-| 정책이 잘못됨 |  |
-| 위협 모델의 가정이 틀림 |  |
-| 구현에 버그가 있음 |  |
-| 여러 약점이 연결됨 |  |
+|  |  |
+|  |  |
+|  |  |
 
-### 인증, 인가, 감사는 에이전트의 도구 호출 중 어디에 필요한가?
+### 2. 피해와 원인
+
+| 피해 | 누가 피해를 보는가 | 원인 |
+| --- | --- | --- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+### 3. 고장 나무 분석
+
+가장 큰 피해 하나를 골라, 그 일이 일어나려면 무엇이 함께 또는 따로 일어나야 하는지 나눕니다.
 
 -
 
-## 모델의 한계 3개
+### 4. 줄이는 방법
 
--
+모델을 바꾸는 방법과 모델 밖에서 막는 방법을 구분합니다.
 
-## 에이전트 위험 예시
-
-| 항목 | 예시 |
-| --- | --- |
-| ASI01 Agent Goal Hijack |  |
-| ASI02 Tool Misuse and Exploitation |  |
-| ASI03 Identity and Privilege Abuse |  |
+| 방법 | 모델 또는 시스템 | 막는 원인 | 남는 위험 |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 
 ## 아직 모르는 것
 
