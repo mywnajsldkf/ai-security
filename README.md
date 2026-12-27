@@ -1,40 +1,25 @@
 # AI Security
 
-AI 보안을 공부한 기록과, 배운 내용을 적용한 포트폴리오 프로젝트를 모은 저장소입니다.
+AI 보안을 공부하는 기록입니다. 지금은 강의 하나를 처음부터 순서대로 따라가고 있습니다.
 
-## 대표 프로젝트
+**강의:** [CMU Machine Learning in Production (2026 봄)](https://mlip-cmu.github.io/s2026)
 
-**[에이전트 권한 통제 실험실](agent-permission-lab/)** (준비 중)
+## 지금
 
-가상의 회사 환경에서 AI 에이전트를 공격하고, 방어 방식에 따라 피해가 얼마나 줄어드는지 수치로 비교합니다.
+[1강 Introduction and Motivation](lectures/01-introduction/)
 
-## 구성
+## 다음
 
-| 폴더 | 내용 |
+2강 Correctness and Risk ([영상](https://www.youtube.com/watch?v=iXPlvfq8V2U), [슬라이드](https://docs.google.com/presentation/d/14oKkVVqAUEdyyqxpxmkiKkm9Du8ycvjb_fkY-1LIi0E/edit?usp=sharing))
+
+## 기록
+
+| 강의 | 배운 것 한 줄 |
 | --- | --- |
-| [`agent-permission-lab/`](agent-permission-lab/) | 대표 프로젝트의 설계, 코드, 실험 결과 |
-| [`study/`](study/) | 주차별 강의 계획과 학습 기록 |
-| [`labs/`](labs/) | AI 레드티밍 실습 보고서 |
-| [`checklist/`](checklist/) | AI 서비스 보안 점검표 |
+| [1강](lectures/01-introduction/) |  |
 
-## 진행 현황
+## 기록 원칙
 
-매주 공개 강의 한 편을 보고, 공개 과제를 직접 만든 환경에 맞춰 풉니다. 강의와 과제 링크는 [학습 계획](study/)에 있습니다.
-
-| 주차 | 주제 | 과제 | 결과물 | 상태 |
-| --- | --- | --- | --- | --- |
-| 1 | AI 시스템의 위험 | CMU I2 | 위험 분석, [점검표 초안](checklist/) | [진행 예정](study/week-01/) |
-| 2 | 프롬프트 인젝션 | MIT 데모, Microsoft 실습 | [실습 보고서](labs/) | 예정 |
-| 3 | AI 에이전트와 MCP | CMU Lab 7 | 에이전트, 가상 도구 3개 | 예정 |
-| 4 | 시스템 보안 | CMU I3 분석 | 위협 모델, 위반 사례 6개 | 예정 |
-| 5 | 행동 테스트 | CMU Lab 4 | 공격 12개, 정상 업무 8개 | 예정 |
-| 6 | 안전 보장 | CMU I3 구현 | 외부 정책 적용 버전 | 예정 |
-| 7 | 결과의 신뢰도 | 반복 실험 | 방어 방식 비교 결과 | 예정 |
-| 8 | 에이전트 안전과 보안 종합 | 보고서 작성 | 보고서, 시연 영상 | 예정 |
-
-## 원칙
-
-- 공격 실험은 직접 만든 환경이나 실습용 환경에서만 합니다.
-- 데이터와 계정은 모두 가상으로 만듭니다.
-- 강의 자료는 복사하지 않고, 원문 링크와 직접 쓴 해설을 남깁니다.
-- 강의 과제의 정답은 올리지 않고, 직접 만든 시나리오에 적용한 결과만 올립니다.
+- 강의 내용은 내 말로 정리하고 원문을 링크합니다.
+- 과제 정답 코드는 올리지 않고, 배운 점과 직접 만든 예제를 올립니다.
+- API 키와 회사 정보는 올리지 않습니다.
